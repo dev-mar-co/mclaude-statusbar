@@ -1,0 +1,26 @@
+[package]
+name = "mclaude-statusbar"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Offline, sandboxed status line for the Claude Code CLI"
+license = "MIT"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "mclaude-statusbar"
+path = "src/main.rs"
+
+[dependencies]
+memchr = "2"
+serde_json = "1"
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = "s"
+panic = "unwind"
+strip = true

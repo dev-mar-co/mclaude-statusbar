@@ -1,0 +1,13 @@
+/target
+
+# Documentacao local (fora do repositorio; README.md continua versionado)
+/AGENTS.md
+/CONSTITUTION.md
+/docs/
+/specs/
+
+# Arquivos e evidencias do Claude
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.mcp.json
